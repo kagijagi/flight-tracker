@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Classic: Vintage aviation badge with circular border and airplane -->
+  <rect width="64" height="64" rx="12" fill="#1e3a5f"/>
+  <!-- Outer ring -->
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#c9a84c" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#c9a84c" stroke-width="0.8"/>
+  <!-- Decorative dots on ring -->
+  <circle cx="32" cy="6.5" r="1.5" fill="#c9a84c"/>
+  <circle cx="32" cy="57.5" r="1.5" fill="#c9a84c"/>
+  <circle cx="6.5" cy="32" r="1.5" fill="#c9a84c"/>
+  <circle cx="57.5" cy="32" r="1.5" fill="#c9a84c"/>
+  <!-- Wings spread horizontally -->
+  <path d="M10,34 L26,30 L26,34 Z" fill="#c9a84c"/>
+  <path d="M54,34 L38,30 L38,34 Z" fill="#c9a84c"/>
+  <!-- Fuselage -->
+  <ellipse cx="32" cy="31" rx="4" ry="12" fill="#e8d5a0"/>
+  <!-- Tail fin -->
+  <path d="M30,42 L32,43 L34,42 L34,38 L30,38 Z" fill="#c9a84c"/>
+  <!-- Propeller area -->
+  <circle cx="32" cy="19.5" r="2.5" fill="#c9a84c"/>
+  <!-- Cockpit window -->
+  <ellipse cx="32" cy="25" rx="1.8" ry="2.5" fill="#1e3a5f"/>
+</svg>

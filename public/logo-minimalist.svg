@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Minimalist: Clean single-stroke airplane silhouette -->
+  <rect width="64" height="64" rx="12" fill="#0f172a"/>
+  <g transform="translate(32,32) rotate(-30)">
+    <path d="M-2,-20 L2,-20 L4,-6 L16,-2 L16,2 L4,4 L2,14 L8,16 L8,19 L0,17 L-8,19 L-8,16 L-2,14 L-4,4 L-16,2 L-16,-2 L-4,-6 Z" 
+      fill="#f8fafc"/>
+  </g>
+</svg>

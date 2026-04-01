@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Calendar: A calendar page with airplane -->
+  <rect width="64" height="64" rx="12" fill="#3b82f6"/>
+  <!-- Calendar body -->
+  <rect x="12" y="14" width="40" height="38" rx="4" fill="#ffffff"/>
+  <!-- Calendar top bar -->
+  <rect x="12" y="14" width="40" height="12" rx="4" fill="#1e40af"/>
+  <rect x="12" y="22" width="40" height="4" fill="#1e40af"/>
+  <!-- Calendar binding rings -->
+  <rect x="21" y="11" width="3" height="8" rx="1.5" fill="#94a3b8"/>
+  <rect x="40" y="11" width="3" height="8" rx="1.5" fill="#94a3b8"/>
+  <!-- Calendar dots for days -->
+  <circle cx="21" cy="34" r="1.5" fill="#cbd5e1"/>
+  <circle cx="28" cy="34" r="1.5" fill="#cbd5e1"/>
+  <circle cx="35" cy="34" r="1.5" fill="#cbd5e1"/>
+  <circle cx="42" cy="34" r="1.5" fill="#cbd5e1"/>
+  <circle cx="21" cy="40" r="1.5" fill="#cbd5e1"/>
+  <circle cx="28" cy="40" r="1.5" fill="#cbd5e1"/>
+  <circle cx="42" cy="40" r="1.5" fill="#cbd5e1"/>
+  <circle cx="21" cy="46" r="1.5" fill="#cbd5e1"/>
+  <circle cx="28" cy="46" r="1.5" fill="#cbd5e1"/>
+  <circle cx="35" cy="46" r="1.5" fill="#cbd5e1"/>
+  <circle cx="42" cy="46" r="1.5" fill="#cbd5e1"/>
+  <!-- Airplane icon over a "selected" day -->
+  <circle cx="35" cy="40" r="3.5" fill="#3b82f6"/>
+  <g transform="translate(35,40) scale(0.3) rotate(-30)">
+    <path d="M-2,-20 L2,-20 L4,-6 L16,-2 L16,2 L4,4 L2,14 L8,16 L8,19 L0,17 L-8,19 L-8,16 L-2,14 L-4,4 L-16,2 L-16,-2 L-4,-6 Z" 
+      fill="#ffffff"/>
+  </g>
+</svg>
